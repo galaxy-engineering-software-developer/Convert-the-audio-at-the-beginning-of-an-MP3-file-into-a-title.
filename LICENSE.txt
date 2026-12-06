@@ -1,0 +1,29 @@
+﻿MP3音声リネーム - ライセンス
+==============================
+
+■ 本ソフトウェアについて
+
+本ソフトウェア（MP3音声リネーム.exe および rename_worker.py、
+SETUP.bat 等の同梱ファイル）の自作部分については、
+個人・商用を問わず、無償で使用・複製・再配布できます。
+ただし、本ソフトウェアは無保証で提供されます。
+使用によって生じたいかなる損害についても、作者は責任を負いません。
+
+
+■ 第三者ソフトウェアについて
+
+本パッケージ自体には第三者ソフトウェアは含まれていません。
+初回セットアップ（SETUP.bat）実行時に、以下のソフトウェアが
+利用者のPCへダウンロード・インストールされます。
+それぞれのライセンスは各プロジェクトの配布物をご確認ください。
+
+・faster-whisper (MIT License)
+  https://github.com/SYSTRAN/faster-whisper
+・CTranslate2 (MIT License)
+  https://github.com/OpenNMT/CTranslate2
+・OpenAI Whisper モデル (MIT License)
+  https://github.com/openai/whisper
+・PyAV (LGPL-3.0)
+  https://github.com/PyAV-Org/PyAV
+・Python (PSF License)
+  https://www.python.org/
